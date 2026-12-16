@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | MainCrafts Technology</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav">
+            <a href="index.html" aria-label="MainCrafts Home"><img src="logo.webp" id="Logo" alt="MainCrafts Technology"></a>
+            <div class="ele">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="inner-hero">
+            <h1>Contact Us</h1>
+            <p>Have a question or want to know more? Send us a message using the form below.</p>
+        </section>
+        <section class="contact-area">
+            <form class="contact-form" id="contactForm" novalidate>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name">
+                <label for="email">Email</label>
+                <input type="text" id="email" name="email" placeholder="Enter your email">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Write your message"></textarea>
+                <button type="submit">Send Message <i class="fa-solid fa-arrow-right-long"></i></button>
+                <p class="form-note" id="formNote" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <div class="foot">
+        <footer>
+            <a href="index.html" aria-label="MainCrafts Home"><img src="logo.webp" id="Logo" alt="MainCrafts Technology"></a>
+            <p>&copy; 2026 MainCrafts Technology. All Rights Reserved.</p>
+            <div class="footer-links"><a href="contact.html">Contact</a></div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
