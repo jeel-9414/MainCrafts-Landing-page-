@@ -50,18 +50,18 @@ The project is a responsive, multi-page company website designed to provide info
 - ⚡ Smooth transitions and hover animations.
 
 ---
-
 ## 📸 Screenshots
 
 ### 🏠 Home Page
-<img src="C:\Users\nikul\Pictures\Screenshots\home1.png" width='600' height='600'>
+![Home Page](./home1.png)
 
 ### 👨‍💻 About Page
-<img src="C:\Users\nikul\Pictures\Screenshots\about.png" width='600' height='600'>
+![About Page](./about.png)
 
 ### 📩 Contact Page
-<img src="C:\Users\nikul\Pictures\Screenshots\contact2.png" width='600' height='600'>
-<img src="C:\Users\nikul\Pictures\Screenshots\contact1.png" width='600' height='600'>
+![Contact Page](./contact2.png)
+
+![Contact Page](./contact1.png)
 ---
 
 ## 📂 Project Structure
@@ -76,12 +76,6 @@ Internship_Work/
 ├── script.js
 ├── logo.webp
 ├── hero-img.webp
-├── screenshots/
-│   ├── home.png
-│   ├── about.png
-│   └── contact.png
-│
-└── README.md
 ```
 
 ---
